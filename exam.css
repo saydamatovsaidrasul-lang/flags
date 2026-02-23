@@ -1,0 +1,55 @@
+body {
+  background-color: green;
+}
+
+p {
+  color: white;
+}
+.rasm {
+  width: 500px;
+  height: 200px;
+}
+img {
+  width: 200px;
+  height: 200px;
+}
+.box-1 {
+  width: 300px;
+  height: 200px;
+  background: radial-gradient(red 30%, white 30% 100%);
+  border-radius: 10px;
+}
+.box-2 {
+  width: 300px;
+  height: 200px;
+  background: linear-gradient(
+    920deg,
+    black 33.3%,
+    red 33.3% 66.6%,
+    gold 66.6% 100%
+  );
+  border-radius: 10px;
+}
+.box-3 {
+  width: 300px;
+  height: 200px;
+  background: linear-gradient(white 33.3%, blue 33.3% 66.6%, red 66.6% 100%);
+  border-radius: 10px;
+}
+
+.sss {
+  font-size: 50px;
+  display: flex;
+  margin: 20px;
+  gap: 20px;
+}
+
+p::first-letter {
+  color: red;
+  font-size: 70px;
+  font-weight: bold;
+}
+p::first-line {
+  color: purple;
+  font-size: 50px;
+}
